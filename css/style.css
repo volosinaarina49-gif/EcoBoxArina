@@ -1,0 +1,2089 @@
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat/Montserrat-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: Montserrat_italic;
+    src: url('../fonts/Montserrat/Montserrat-Italic-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: Comfortaa;
+    src: url('../fonts/Comfortaa/Comfortaa-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('../fonts/Inter/Inter-VariableFont_opsz_wght.ttf');
+}
+
+
+*{
+    margin: 0;
+    font-family: Comfortaa;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.header__logo {
+    position: relative;
+    z-index: 1;
+}
+
+.header__logo__name, .header__logo__name--2, .header__logo__name--3 {
+    display: flex;
+    gap: 13px;
+}
+
+.header__logo__name {
+    margin-top: 55px;
+}
+
+.header__logo__back {
+    position: absolute;
+    z-index: -1;
+    left: -70px;
+}
+
+.header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+    font-family: Inter;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 48px;
+    color: #4CAF50;
+}
+
+.header__logo__caption {
+    text-align: center;
+    font-family: Comfortaa;
+    font-size: 14px;
+    color: #020202;
+    padding-top: 10px;
+}
+
+.nav {
+    padding-top: 70px;
+}
+
+.header__menu {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    background: #F5FAFF;
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    border-radius: 0 190px 190px 0;
+    padding: 15px 0 15px 70px;
+}
+
+.header__menu__li, .header__menu__last, .header__menu__li__first, .header__menu__li--3 {
+    list-style: none;
+    padding-left: 35px;
+}
+
+.header__menu__li__first {
+    padding-left: 25px;
+}
+
+.header__menu__last {
+    padding-left: 55px;
+}
+
+.header__menu__link {
+    text-decoration: none;
+    color: #020202;
+    font-family: Montserrat;
+    font-size: 14px;
+    text-align: center;
+}
+
+.screen--7__link, .screen--7__link--1 {
+    text-decoration: none;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 60px;
+    color: #2C3E50;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.header__button__text {
+    color: #64D370;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: bold;
+    font-size: 14px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.header__button {
+    background: #F5FAFF;
+    margin-left: 35%;
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    border-radius: 190px;
+    padding: 15px 5px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.header__button__li {
+    text-decoration: none;
+}
+
+.main__page {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 10% 50% 10%;
+    grid-template-rows: 230px;
+}
+
+main {
+    background-color: #64D370;
+    padding: 0 10% 2% 10%;
+}
+
+.main__page__texts__title, .highlight1 {
+    font-family: Comfortaa;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 55px;
+    letter-spacing: 0.025em;
+}
+
+.main__page__texts__descr {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #2C3E50;
+    padding: 5% 0 8% 0;
+}
+
+.highlight1 {
+    color: #64D370;
+}
+
+.main__page__texts__btn {
+    padding: 15px 70px;
+    background: #64D370;
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    border-color: transparent;
+    border-radius: 190px;
+    font-weight: 700;
+    font-size: 26px;
+    font-family: Montserrat;
+    text-align: center;
+    letter-spacing: 0.025em;
+    color: #F5FAFF;
+    transition: transform 0.5s ease-in-out;
+}
+
+.main__page__pic {
+    margin-left: 200px;
+}
+
+.main__page__texts {
+    padding-top: 150px;
+    background: rgba(245, 250, 255, 0.8);
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    border-radius: 30px;
+    padding: 5%;
+    margin: 20% 5%;
+}
+
+.padding__html {
+    padding: 0 12%;
+}
+
+.screen--2__title {
+    display: flex;
+    justify-content: center;
+    margin: 8% 0 5% 0;
+}
+
+.screen--2__title__start {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+}
+
+.screen--2__pros {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 100px;
+    padding: 0 15%;
+    margin-bottom: 10%;
+}
+
+.screen--2__pros__card__img {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15%;
+}
+
+.screen--2__pros__card__title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+    color: #2C3E50;
+    margin-bottom: 10%;
+}
+
+.screen--2__pros__card__descr {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+    color: #7F8C8D;
+}
+
+.screen--3__title {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+    margin-bottom: 5%;
+}
+
+.screen--3__steps {
+    display: grid;
+    grid-template-columns: 550px 5% 550px 5% 550px;
+}
+
+.screen--3__steps__card, .screen--3__steps__card--2 {
+    border: white 0px solid;
+    border-radius: 300px;
+    padding: 18% 5%;
+    margin: 0 12%;
+    box-shadow: 0px 0px 30px rgba(86, 86, 86, 0.3);
+}
+
+.screen--3__steps__card {
+    background-color: #64D370;
+}
+
+.screen--3__steps__card--2 {
+    background-color: #F5FAFF;
+}
+
+.screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    text-align: center;
+}
+
+.screen--3__steps__card__title, .screen--3__steps__card--2__title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 39px;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.screen--3__steps__card__title__highlight, .screen--3__steps__card__title, .screen--3__steps__card__descr {
+    color: #FFFFFF;
+}
+
+.screen--3__steps__card--2__title__highlight, .screen--3__steps__card--2__title, .screen--3__steps__card--2__descr {
+    color: #64D370;
+}
+
+.screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.screen--3__steps__arrow {
+    display: flex;
+    align-items: center;
+}
+
+.screen--4__title {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+    text-align: center;
+    margin-top: 12%;
+}
+
+.screen--4, .screen--5 {
+    margin: auto; 
+    overflow: hidden;
+}
+
+.screen--4 {
+    margin: 0 16%;
+}
+
+.screen--5__reviews {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% / 2) - 200px);
+  gap: 200px;
+  transition: transform 0.5s ease-in-out;
+  will-change: transform;
+}
+
+.screen--4__options {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 3) - 50px);
+    gap: 60px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.prev, .next, .prev2, .next2 {
+    background-color: transparent;
+    border: 1px transparent solid ;
+    cursor: pointer;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 25px;
+}
+
+.screen--4__options__menu__bottom {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    justify-content: space-between;
+}
+
+.screen--4__title {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+    margin-bottom: 3%;
+}
+
+.slide {
+    border: #37C245 5px solid;
+    border-radius: 30px;
+    padding: 6% 4% 5% 4%;
+}
+
+.screen--4__options__menu__plate {
+    display: flex;
+    justify-content: center;
+}
+
+.screen--4__options__menu__bottom__price {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 44px;
+}
+
+.screen--4__options__menu__bottom__price__measures {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.screen--4__options__menu__bottom__btn {
+    padding: 15px 40px;
+    background: #64D370;
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    border-color: transparent;
+    border-radius: 190px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.screen--4__options__menu__title {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 45px;
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 3%;
+}
+
+.screen--4__options__menu__descr {
+    font-family: Comfortaa;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 22px;
+    margin-bottom: 2%;
+}
+
+.screen--4__options__menu__dish__start {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 39px;
+}
+
+.screen--4__options__menu__dish {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 2%;
+}
+
+.screen--5 {
+  margin: auto;
+  overflow: hidden;
+  background-color: #64D370;
+  margin-top: 8%;
+  padding: 4% 7% 7% 7%;
+  width: 100%; 
+  box-sizing: border-box;
+}
+
+.screen--5__title {
+    display: flex;
+    gap: 1%;
+    margin-bottom: 5%;
+}
+
+.screen--5__title__text {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+}
+
+.screen--5__reviews__card {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 2) - 50px);
+    grid-template-columns: 300px 400px;
+    gap: 30px;
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+    width: calc(100% + 50px); /* Компенсируем gap для последней карточки */
+    margin-left: -25px; /* Центрируем сетку */
+    padding: 0 25px; /* Внутренний отступ для видимости крайних карточек */
+    box-sizing: border-box;
+    background-color: #fffc;
+    border-radius: 30px;
+    padding: 5% 0 5% 5%;
+}
+
+.screen--5__reviews__card__part1__img {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.screen--5__reviews__card__part1__name {
+    text-align: end;
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.prev2:disabled, .next2:disabled, .prev:disabled, .next:disabled  {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.screen--5__reviews__card__part1__img {
+    margin-bottom: 5%;
+}
+
+.screen--5__reviews__card__part1__review {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.screen--6 {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 100px;
+   padding-top: 5%;
+   margin: 0;
+   margin-top: 5%;
+}
+
+.screen--6__part2__form {
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.screen--6__part1__title {
+    font-family: Comfortaa;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    color: #2C3E50;
+}
+
+.screen--6__part2__form__input {
+    border: 2px solid #37C245;
+    border-radius: 30px;
+    padding: 1% 3%;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 60px;
+    color: #2C3E50;
+    margin-bottom: 2%;
+}
+
+.screen--6__part2__form__input::placeholder {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 60px;
+    color: #2C3E50;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 15% 10% 10% 10% 5% 5% 5% 40%;
+    padding: 4% 12% 3% 12%;
+    background: #F5FAFF;
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    margin: 0;
+}
+
+.screen--7__copyright {
+    text-align: end;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    padding-top: 2%;
+}
+
+.hiden, .header__logo__name__img__white  {
+    display: none;
+}
+
+.screen--6__part1__pic  {
+    display: flex;
+    align-items: end;
+}
+
+.header__logo__name__img, .header__logo__name__title, .header__logo__name__img--2, .header__logo__name__img--3, .header__logo__name__title--3, .header__logo__name__title--2 {
+    display: flex;
+    align-items: center;
+}
+
+.screen--5__reviews__card__part1__review {
+    max-width: 80%;
+}
+
+.main__page__texts {
+    animation-name: showup;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-timing-function: ease;
+}
+
+.header__button:hover, .header__button__text:hover {
+    background-color: #abe4b1;
+    color: #F5FAFF;
+    transition: transform 0.5s ease-in-out;
+}
+
+.main__page__texts__btn:hover, .screen--4__options__menu__bottom__btn:hover {
+    background-color: #F5FAFF;
+    color: #4CAF50;
+}
+
+.screen--3__steps__card:hover {
+    background-color: #2d7130;
+}
+
+.screen--3__steps__card--2:hover {
+    background-color: #f1ffee;
+}
+
+@keyframes showup {
+    0% {
+        background-color: #37C245;
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    100% {
+        background: rgba(245, 250, 255, 0.8);
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media screen and (max-width: 2220px) {
+    /*fonts*/
+    .header__logo__name__title {
+        font-size: 35px;
+        line-height: 40px;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 25px;
+        line-height: 40px;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title {
+        font-size: 35px;
+        line-height: 50px;
+    }
+
+    .main__page__texts__descr {
+        font-size: 22px;
+        line-height: 25px;
+        padding: 5% 0 8% 0;
+    }
+
+    .main__page__texts__btn {
+        font-size: 22px;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 25px;
+        line-height: 35px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 40px;
+        line-height: 50px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 12px;
+        line-height: 22px;
+    }
+
+    .screen--4__options__menu__descr {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 26px;
+        line-height: 35px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 14px;
+        line-height: 21px;
+        margin-bottom: 2%;
+    }
+
+    .screen--4__options__menu__bottom__price {
+        font-size: 25px;
+        line-height: 35px;
+    }
+
+    .slide {
+        padding: 6% 4% 4% 4%;
+    }
+
+    .screen--5__reviews__card {
+        grid-template-columns: 200px 300px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        font-size: 12px;
+        line-height: 22px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-size: 16px;
+        line-height: 21px;
+        margin-top: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        font-size: 11.8px;
+        line-height: 17px;
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 22px;
+        line-height: 40px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 22px;
+        line-height: 40px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 22px;
+        line-height: 50px;
+    }
+
+    .screen--4__options__menu__bottom__price__measures {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        padding: 15px 5px;
+        border-radius: 100px;
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+
+    /*fonts*/
+
+    .screen--5__reviews__card__part1__img__pic {
+        max-width: 95%;
+    }
+
+    header {
+        grid-template-columns: 13% 50% 10%;
+    }
+
+    .screen--3__steps {
+        grid-template-columns: 420px 3% 420px 3% 420px;
+    }
+
+    .header__menu {
+        padding: 15px 0 15px 60px;
+        grid-template-columns: 20% 30% 30% 20%;
+    }
+
+    .main__page__texts {
+        margin: 15% 5% 25% 5%;
+    }
+
+    main {
+        padding: 0 0 0 10%;
+    }
+
+    .main__page {
+        grid-template-columns: 650px 500px;
+    }
+
+    .header__logo__back {
+        left: -65px;
+    }
+
+    .header__menu__li {
+        text-align: center;
+    }
+
+    .header__menu__last {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .main__page__pic {
+        margin: 0 0 0 150px;
+    }
+
+    .main__page__pic__img {
+        max-width: 160%;
+    }
+
+    .screen--3__steps__card, .screen--3__steps__card--2 {
+        padding: 13% 5%;
+    }
+
+    .screen--4__options__menu__plate__img {
+        max-width: 50%;
+    }
+
+    .screen--6__part1__pic__img {
+        max-width: 90%;
+    }
+
+    .screen--6__part1__pic {
+        margin-top: 10%;
+        padding-right: 5%;
+    }
+
+    .screen--2__pros {
+        gap: 30px;
+        padding: 0 8%;
+        margin-bottom: 10%;
+    }
+
+    .screen--4__options__menu__bottom {
+        margin-top: 5%;
+    
+    }
+
+    .screen--6__part2__form {
+        grid-template-rows: repeat(5, 75px);
+    }
+
+}
+
+@media screen and (max-width: 1640px) {
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight, .screen--3__title, .screen--5__title__text {
+        font-size: 35px;
+        line-height: 40px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 10px;
+        line-height: 18px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 10px;
+        line-height: 18px;
+    }
+
+    .screen--3__steps__card, .screen--3__steps__card--2 {
+        padding: 15% 5%;
+    }
+
+    .screen--3__steps {
+        grid-template-columns: 350px 3% 350px 3% 350px;
+    }
+
+    .screen--2__pros {
+        gap: 70px;
+        padding: 0 0;
+    }
+
+    .screen--5__reviews {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: calc((100% / 2) - 120px);
+        gap: 120px;
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 16px;
+        line-height: 30px;
+        border-radius: 20px;
+        margin-bottom: 1.5%;
+    }
+
+    .screen--6__part2__form {
+        display: grid;
+        grid-template-rows: repeat(5, 55px);
+    }
+
+    .main__page__texts__btn {
+        font-size: 16px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 16px;
+        line-height: 50px;
+    }
+
+    .header__logo__name--3 {
+        padding-right: 5%;
+    }
+
+    .screen--7__socials__pic {
+        max-width: 80%;
+    }
+
+    .screen--7__socials__img {
+        margin-top: 5%;
+    }
+
+    footer {
+        grid-template-columns: 15% 15% 13% 12% 5% 5% 5% 30%;
+    }
+
+    .main__page__texts__title, .highlight1 {
+        font-size: 25px;
+        line-height: 40px;
+        font-weight: 900;
+    }
+
+    .main__page__texts__descr {
+        font-size: 18px;
+        line-height: 20px;
+        padding: 3% 0 6% 0;
+    }
+
+    .main__page {
+        grid-template-columns: 550px 300px;
+    }
+
+    .main__page__pic {
+        margin: 0 0 50px 140px;
+    }
+
+    .main__page__pic__img {
+        max-width: 300%;
+    }
+
+    .main__page__texts {
+        margin: 15% 5% 45% 5%;
+    }
+
+    header {
+        grid-template-columns: 16% 50% 10%;
+    }
+
+
+}
+
+@media screen and (max-width: 1440px) {
+
+    .main__page__texts__descr {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 3% 0 4% 0;
+    }
+
+    .screen--2__pros__card__title, .screen--2__pros__card__descr {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+     .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 20px;
+        line-height: 35px;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title, .screen--3__title, .screen--5__title__text {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .main__page__texts__descr {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 3% 0 5% 0;
+    }
+
+    .main__page__texts__btn {
+        font-size: 17px;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 10px;
+        line-height: 20px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 10px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__descr {
+        font-size: 14px;
+        line-height: 17px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 11px;
+        line-height: 16px;
+        margin-bottom: 2%;
+    }
+
+    .header__menu__link {
+        font-size: 10px;
+    }
+
+    .screen--4__options__menu__bottom__price {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-size: 12px;
+        line-height: 18px;
+        margin-top: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        font-size: 9.8px;
+        line-height: 14px;
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 14px;
+        line-height: 50px;
+    }
+
+    .screen--4__options__menu__bottom__price__measures {
+        font-size: 12px;
+        line-height: 17px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        padding: 15px 5px;
+        border-radius: 100px;
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .header__button__text {
+        font-size: 10px;
+    }
+
+    .header__logo__caption {
+        font-size: 12px;
+        padding-top: 10px;
+    }
+
+    /*fonts*/
+
+    .header__logo__name {
+        margin-left: 9%;
+    }
+
+    header {
+        grid-template-columns: 16.5% 65%;
+    }
+
+    .header__logo__caption {
+        margin-left: 10%;
+    }
+
+    .header__menu {
+        padding: 15px 0 15px 60px;
+        grid-template-columns: 17% 30% 30% 17%;
+    }
+
+    .header__menu__li {
+        padding-left: 45px;
+    }
+
+    .header__menu__li--3 {
+        padding-left: 35px;
+    }
+
+    .header__button {
+        display: none;
+    }
+
+    .main__page {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 550px;
+    }
+
+    .main__page__pic {
+        display: none;
+    }
+
+    header {
+        grid-template-rows: 1fr 5px;
+    }
+
+    .main__page__texts {
+        margin: 8% 31% 5% 18%;
+        padding: 3% 5%;
+    }
+
+    .hiden {
+        display: block;
+    }
+
+    .header__logo__name__img__pic {
+        max-width: 80%;
+    }
+
+    .header__logo__name--2 {
+        gap: 0;
+        margin-left: 1%;
+    }
+
+    .screen--3__steps__arrow {
+        display: none;
+    }
+
+    .screen--3__steps {
+        grid-template-columns: 280px 280px 280px;
+        margin-left: 10%;
+        grid-template-rows: 250px;
+    }
+
+    .screen--3__steps__card, .screen--3__steps__card--2 {
+        margin: 0 3%;
+        width: 250px;
+    }
+
+    .screen--4 {
+        margin: 0 25%;
+    }
+
+    .screen--6__part1__pic {
+        display: none;
+    }
+
+    .slide, .screen--5__reviews__card {
+        flex: 0 0 100%;
+        min-width: 100%;
+        border: transparent;
+    }
+
+    .screen--5__reviews {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        gap: 500px;
+        margin: 0 22%;
+    }
+
+    .screen--4__options {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        gap: 10px;
+    }
+
+    .screen--5__title__img {
+        display: none;
+    }
+
+    .screen--6 {
+        grid-template-columns: 1fr;
+        grid-template-rows: 50px 360px;
+        margin: 0 20%;
+        gap: 10%;
+    }
+
+    .screen--5__title {
+        margin: 0 0 2% 0;
+        display: block;
+    }
+
+    .screen--5__title__text {
+        text-align: center;
+    }
+
+    .screen--3__title {
+        text-align: center;
+    }
+
+
+}
+
+.burger {
+    display: none;
+    background: rgba(245, 250, 255, 0.8);
+    box-shadow: 0px 0px 40px rgba(86, 86, 86, 0.3);
+    padding: 17px 17px;
+    width: 50px;
+    height: 60px;
+    border: transparent 1px solid;
+    border-radius: 15px;
+    margin-left: 100%;
+    cursor: pointer;
+}
+
+.burger.active {
+    display: block;
+    margin-bottom: 10%;
+}
+
+.header__menu.active {
+    display: block;
+}
+
+@media screen and (max-width: 1160px) {
+    .header__menu {
+        display: none;
+    }
+
+    .nav {
+        display: grid;
+        grid-template-columns: 90% 10%;
+    }
+
+    .header__menu.active {
+        border-radius: 30px;
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 50% 50%;
+    }
+
+    .header__menu__li__first, .header__menu__li__last, .header__menu__li, .header__menu__li--3 {
+        padding: 0;
+        text-align: center;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .hiden {
+        display: none;
+    }
+
+    .main__page {
+        grid-template-rows: 440px;
+    }
+
+    /*fonts*/
+
+    .main__page__texts__descr {
+        font-size: 12px;
+        line-height: 15px;
+        padding: 8% 0 10% 0;
+    }
+
+    .screen--2__pros__card__title, .screen--2__pros__card__descr {
+        font-size: 8px;
+        line-height: 16px;
+    }
+
+     .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 22px;
+        line-height: 22px;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title, .screen--3__title, .screen--5__title__text {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .main__page__texts__btn {
+        font-size: 12px;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 10px;
+        line-height: 20px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 22px;
+        line-height: 22px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 7px;
+        line-height: 15px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 10px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__descr {
+        font-size: 12px;
+        line-height: 17px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 17px;
+        line-height: 23px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 9px;
+        line-height: 12px;
+        margin-bottom: 2%;
+    }
+
+    .header__menu__link {
+        font-size: 8px;
+    }
+
+    .screen--4__options__menu__bottom__price {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        font-size: 11px;
+        line-height: 16px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-size: 10px;
+        line-height: 14px;
+        margin-top: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        font-size: 7.8px;
+        line-height: 12px;
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 14px;
+        line-height: 25px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 10px;
+        line-height: 50px;
+    }
+
+    .screen--4__options__menu__bottom__price__measures {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        padding: 15px 5px;
+        border-radius: 100px;
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .header__button__text {
+        font-size: 8px;
+    }
+
+    .header__logo__caption {
+        font-size: 10px;
+        padding-top: 10px;
+    }
+
+    /*fonts*/
+
+    .screen--2__pros {
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        grid-template-columns: 1fr;
+        margin: 0 20%;
+        gap: 20px;
+    }
+
+    header {
+        grid-template-columns: 19.5% 65%;
+    }
+
+    .screen--2__pros__card__img {
+        margin-bottom: 3%;
+    }
+
+    .screen--2__pros__card__title {
+        margin-bottom: 2%;
+    }
+
+    .screen--3__steps {
+        grid-template-columns: 200px;
+        grid-template-rows: 200px 200px 200px;
+        gap: 20px;
+        width: 200px;
+        margin-left: 0;
+    }
+
+    .screen--3__steps__card, .screen--3__steps__card--2 {
+        width: 100%;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 8px;
+        line-height: 15px;
+    }
+
+    .screen--3 {
+        margin-top: 9%;
+    }
+
+    .main__page {
+        grid-template-rows: 1fr;
+    }
+
+    .wrappped {
+        display: flex;
+        justify-content: center;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        max-width: 50%;
+    }
+
+    .screen--7__link--1 {
+        display: none;
+    }
+
+    .screen--6 {
+        grid-template-columns: 1fr;
+        grid-template-rows: 50px 360px;
+        margin: 0 20%;
+        gap: 3%;
+    }
+
+    footer {
+        grid-template-columns: 25% 15% 15% 5% 5% 5% 30%;
+    }
+
+    .screen--7__socials__img {
+        margin-top: 25%;
+    }
+
+    .header__logo__name__img__pic, .header__logo__name__img--3  {
+        display: none;
+    }
+
+
+}
+
+@media screen and (max-width: 820px) {
+
+    header {
+        grid-template-columns: 27.5% 50%;
+    }
+
+    footer {
+        grid-template-columns: 50% 50%;
+    }
+
+    .screen--6 {
+        grid-template-rows: 40px 250px;
+    }
+
+    .main__page__texts__btn {
+        font-size: 8px;
+    }
+
+    .main__page__texts {
+        margin: 8% 25% 5% 13%;
+    }
+
+    .header__logo__back, .header__logo__caption, .header__logo__name__img, .screen--7__link, .screen--7__socials {
+        display: none;
+    }
+
+    .nav {
+        padding-top: 50px;
+    }
+
+    .header__logo__name__img__white  {
+        display: block;
+    }
+
+
+    .header__logo__name__img__white__pic {
+        max-width: 80%;
+    }
+
+    .header__logo__name__title {
+        color: #F5FAFF;
+    }
+
+    .header__logo__name {
+        gap: 0;
+    }
+
+    .header__menu {
+        padding: 15px 0 15px 15px;
+    }
+
+    .screen--5__reviews {
+        margin: 0 16%;
+        gap: 590px;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title, .screen--3__title, .screen--5__title__text {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .screen--6__part2__form {
+        grid-template-rows: repeat(5, 40px);
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 10px;
+        line-height: 20px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 10px;
+        line-height: 20px;
+        border: 1px #37C245 solid;
+    }
+
+    .screen--5__reviews__card__part1__img__pic {
+        max-width: 85%;
+    }
+
+    .screen--5__reviews__card__part1__img {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        text-align: start;
+    }
+
+    .screen--5__reviews__card {
+        gap: 0;
+    }
+
+}
+
+@media screen and (max-width: 630px) {
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 8px;
+        line-height: 20px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 8px;
+        line-height: 20px;
+        border: 1px #37C245 solid;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title, .screen--3__title, .screen--5__title__text {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+        .main__page__texts__descr {
+        font-size: 10px;
+        line-height: 13px;
+        padding: 8% 0 10% 0;
+    }
+
+    .screen--2__pros__card__title, .screen--2__pros__card__descr {
+        font-size: 6px;
+        line-height: 16px;
+    }
+
+     .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .main__page__texts__btn {
+        font-size: 9px;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 8px;
+        line-height: 16px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 16px;
+        line-height: 16px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 9px;
+        line-height: 20px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 8px;
+        line-height: 17px;
+    }
+
+    .screen--4__options__menu__descr {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 8px;
+        line-height: 10px;
+        margin-bottom: 2%;
+    }
+
+    .header__menu__link {
+        font-size: 7px;
+    }
+
+    .screen--4__options__menu__bottom__price {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        font-size: 9px;
+        line-height: 13px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-size: 8px;
+        line-height: 12px;
+        margin-top: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        font-size: 6.8px;
+        line-height: 10px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 8.5px;
+        line-height: 50px;
+    }
+
+    .screen--4__options__menu__bottom__price__measures {
+        font-size: 8px;
+        line-height: 12px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        padding: 15px 5px;
+        border-radius: 100px;
+        font-size: 8px;
+        line-height: 12px;
+    }
+
+    .header__button__text {
+        font-size: 7px;
+    }
+
+    .header__logo__caption {
+        font-size: 9px;
+        padding-top: 10px;
+    }
+
+    .header__logo__name__img__white {
+        display: none;
+    }
+
+    .screen--2__pros {
+        margin: 0 30%;
+    }
+
+    .screen--5__reviews__card__part1__img, .screen--5__reviews__card__part1__img__pic {
+        display: none;
+    }
+
+    .screen--5__reviews__card {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: 10% 80%;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-weight: 800;
+    }
+
+    .screen--5__reviews {
+        margin: 0 20% 0 25%;
+    }
+
+    .screen--5__reviews__card__part2 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .screen--5__reviews__card__part1__name, .screen--5__reviews__card__part1__review {
+        text-align: center;
+    }
+
+    .screen--5__reviews__card {
+        padding: 7%;
+        gap: 50px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        margin: 0;
+    }
+
+    .btn__img {
+        max-width: 50%;
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .hide, .header__logo__name__title, .header__logo {
+        display: none;
+    }
+
+    .nav {
+        padding-top: 25px;
+    }
+
+    header {
+        grid-template-columns: 75%;
+        grid-template-rows: 10% 30%;
+    }
+
+    .main__page__texts {
+        margin: 3% 15% 5% 2%;
+    }
+
+    .main__page__texts__btn {
+        padding: 10px 40px;
+    }
+
+    .screen--6__part2__form__input::placeholder {
+        font-size: 8px;
+        line-height: 20px;
+    }
+
+    .screen--6__part2__form__input {
+        font-size: 8px;
+        line-height: 20px;
+        border: 1px #37C245 solid;
+    }
+
+    .main__page__texts__title, .highlight1, .screen--2__title__start, .screen--4__title, .screen--6__part1__title, .screen--6__part1__title, .screen--3__title, .screen--5__title__text {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+        .main__page__texts__descr {
+        font-size: 10px;
+        line-height: 13px;
+        padding: 8% 0 10% 0;
+    }
+
+    .screen--2__pros__card__title, .screen--2__pros__card__descr {
+        font-size: 6px;
+        line-height: 16px;
+    }
+
+     .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .main__page__texts__btn {
+        font-size: 9px;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 8px;
+        line-height: 16px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 16px;
+        line-height: 16px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 9px;
+        line-height: 20px;
+    }
+
+    .screen--3__steps__card--2__descr {
+        font-size: 8px;
+        line-height: 17px;
+    }
+
+    .screen--4__options__menu__descr {
+        font-size: 5px;
+        line-height: 14px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 8px;
+        line-height: 10px;
+        margin-bottom: 2%;
+    }
+
+    .header__menu__link {
+        font-size: 7px;
+    }
+
+    .screen--4__options__menu__bottom__price {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        font-size: 9px;
+        line-height: 13px;
+    }
+
+    .screen--5__reviews__card__part1__name {
+        font-size: 8px;
+        line-height: 12px;
+        margin-top: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        font-size: 6.8px;
+        line-height: 10px;
+    }
+
+    .screen--7__link, .screen--7__copyright, .screen--7__link--1 {
+        font-size: 8.5px;
+        line-height: 50px;
+    }
+
+    .screen--4__options__menu__bottom__price__measures {
+        font-size: 8px;
+        line-height: 12px;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        padding: 15px 5px;
+        border-radius: 100px;
+        font-size: 8px;
+        line-height: 12px;
+    }
+
+    .header__button__text {
+        font-size: 7px;
+    }
+
+    .header__logo__caption {
+        font-size: 9px;
+        padding-top: 10px;
+    }
+
+    .screen--6__part2__form__input {
+        border-radius: 15px;
+    }
+
+    .main__page__texts {
+        padding: 5%;
+    }
+
+    .screen--5__reviews__card__part1__review {
+        max-width: 80%;
+    }
+
+
+}
+
+@media screen and (max-width: 470px) {
+    .screen--5__reviews__card__part2 {
+        display: flex;
+        justify-content: start;
+    }
+
+    header {
+        grid-template-columns: 60%;
+    }
+
+    .screen--5__reviews__card__part1__name, .screen--5__reviews__card__part1__review {
+        text-align: start;
+    }
+
+    .screen--5__reviews {
+        margin: 0 0 0 20%;
+    }
+
+    .screen--5__reviews__card {
+        padding: 7%;
+        gap: 30px;
+    }
+
+    .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    .screen--2__title__start {
+        font-size: 12px;
+    }
+
+    .screen--2__pros {
+        margin: 0 0;
+    }
+
+    .screen--4__options__menu__bottom__btn {
+        display: none;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 5px;
+    }
+
+    .screen--6 {
+        grid-template-columns: 1fr;
+        grid-template-rows: 20px 200px;
+        margin: 0 0;
+        gap: 3%;
+    }
+
+    .screen--6__part2__form {
+        grid-template-rows: repeat(5, 30px);
+    }
+
+    .screen--2__pros__card__img__pic {
+        max-width: 10%;
+    }
+
+}
+
+@media screen and (max-width: 310px) {
+    .header__logo__name__title, .header__logo__name__title--3, .header__logo__name__title--2 {
+        font-size: 6px;
+        line-height: 14px;
+    }
+
+    .screen--2__title__start {
+        font-size: 9px;
+    }
+
+    .screen--7__copyright {
+        font-size: 6px;
+        line-height: 10px;
+    }
+
+    .screen--2__pros__card__img__pic {
+        max-width: 20%;
+    }
+
+    .header__menu__link {
+        font-size: 5px;
+    }
+
+    .hideit {
+        display: none;
+    }
+}
+@media screen and (max-width: 270px) {
+    .screen--3__steps {
+        grid-template-columns: 100px;
+        grid-template-rows: 100px 100px 100px;
+        gap: 20px;
+        width: 100px;
+        margin-left: 0;
+    }
+
+    .screen--3__steps__card__title, .screen--3__steps__card--2__title {
+        font-size: 6px;
+        line-height: 8px;
+    }
+
+    .screen--3__steps__card__title__highlight, .screen--3__steps__card--2__title__highlight {
+        font-size: 9px;
+        line-height: 12px;
+    }
+
+    .screen--3__steps__card__descr, .screen--3__steps__card--2__descr {
+        font-size: 5px;
+        line-height: 8px;
+    }
+
+    .screen--4__options__menu__descr {
+        display: none;
+    }
+
+    .screen--4__options__menu__title {
+        font-size: 8px;
+        line-height: 10px;
+    }
+
+    .screen--4__options__menu__dish {
+        font-size: 6px;
+        line-height: 8px;
+    }
+
+    .screen--4__options__menu__dish__start {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    .screen--4__options__menu__bottom {
+        grid-template-columns: 100%;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 5px;
+    }
+
+    .screen--2__pros__card__img__pic {
+        max-width: 20%;
+    }
+}
